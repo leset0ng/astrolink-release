@@ -1,0 +1,70 @@
+{
+  "item": {
+    "id": "astrolink",
+    "restype": "canopus",
+    "name": "AstroLink",
+    "description": "给快应用提供跨设备互联服务",
+    "preview": [
+      "media/4D26F567DBBD924655171AC974607B0F.webp"
+    ],
+    "icon": "media/0A02A05BCA1B8199E5629149A50F2CAF.png",
+    "cover": "media/4D26F567DBBD924655171AC974607B0F.png",
+    "author": [
+      {
+        "name": "lst",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "0.1.0",
+      "file_name": "downloads/astrolink-0.1.0-band11.canopus",
+      "versionCode": 44,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "0.1.0",
+      "file_name": "downloads/astrolink-0.1.0-band11.canopus",
+      "versionCode": 44,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "0.1.0",
+      "file_name": "downloads/astrolink-0.1.0-band10pro.canopus",
+      "versionCode": 44,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.036",
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
