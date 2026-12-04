@@ -58,9 +58,6 @@
     }
   },
   "ext": {
-    "canopusManager": {
-      "minVersion": "2.0.6"
-    },
     "bundledResources": {
       "recommended": [
         {
