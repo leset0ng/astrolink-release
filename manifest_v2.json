@@ -19,9 +19,9 @@
   "links": [],
   "downloads": {
     "xmb11": {
-      "version": "0.1.0",
-      "file_name": "downloads/astrolink-0.1.0-band11.canopus",
-      "versionCode": 44,
+      "version": "0.1.1",
+      "file_name": "downloads/astrolink-0.1.1-band11.canopus",
+      "versionCode": 45,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -32,9 +32,9 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.1.0",
-      "file_name": "downloads/astrolink-0.1.0-band11.canopus",
-      "versionCode": 44,
+      "version": "0.1.1",
+      "file_name": "downloads/astrolink-0.1.1-band11.canopus",
+      "versionCode": 45,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -45,9 +45,9 @@
       }
     },
     "xmb10p": {
-      "version": "0.1.0",
-      "file_name": "downloads/astrolink-0.1.0-band10pro.canopus",
-      "versionCode": 44,
+      "version": "0.1.1",
+      "file_name": "downloads/astrolink-0.1.1-band10pro.canopus",
+      "versionCode": 45,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -58,6 +58,9 @@
     }
   },
   "ext": {
+    "canopusManager": {
+      "minVersion": "2.0.6"
+    },
     "bundledResources": {
       "recommended": [
         {
