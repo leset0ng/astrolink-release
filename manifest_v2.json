@@ -55,6 +55,41 @@
           "xiaomi-band-10-pro-3.101.043"
         ]
       }
+    },
+    "xmb10": {
+      "version": "0.1.1",
+      "file_name": "downloads/astrolink-0.1.1-band10.canopus",
+      "versionCode": 45,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb10nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/astrolink-0.1.1-band10.canopus",
+      "versionCode": 45,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb9p": {
+      "version": "0.1.1",
+      "file_name": "downloads/astrolink-0.1.1-band9pro.canopus",
+      "versionCode": 45,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
     }
   },
   "ext": {
